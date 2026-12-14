@@ -25,6 +25,10 @@ I build Mac utilities in Swift. I like starting with something you can do with y
 
 ## GitHub activity
 
+<a href="https://pramitm1910-droid.github.io/pramitm1910-droid/#universe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img alt="13 weeks of daily contributions as a skyline. Taller buildings mark more contributions. Open the interactive visualizations." src="assets/skyline-light.svg" width="100%"></picture></a>
+
+[Explore ten views](https://pramitm1910-droid.github.io/pramitm1910-droid/#universe) · [Daily counts](docs/daily.json)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <img alt="Weekly contributions over 13 weeks, active days, public repositories and stars received" src="assets/activity-light.svg" width="100%">

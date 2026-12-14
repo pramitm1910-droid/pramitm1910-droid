@@ -4,6 +4,10 @@ const root=document.documentElement;
 const system=matchMedia('(prefers-color-scheme: light)');
 const theme=$('#mode');
 let choice='system';
+try{
+  const saved=localStorage.getItem('contour-appearance');
+  if(['light','dark','system'].includes(saved))choice=saved;
+}catch{}
 function appearance(){
   const light=choice==='system'?system.matches:choice==='light';
   root.dataset.theme=light?'light':'dark';
@@ -17,7 +21,7 @@ function appearance(){
   });
 }
 theme.hidden=false;
-theme.onclick=()=>{choice={system:'dark',dark:'light',light:'system'}[choice];appearance()};
+theme.onclick=()=>{choice={system:'dark',dark:'light',light:'system'}[choice];try{localStorage.setItem('contour-appearance',choice)}catch{}appearance()};
 system.addEventListener('change',appearance);
 appearance();
 const modal=$('dialog');

@@ -10,11 +10,18 @@
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="site.css">
 <script defer src="site.js"></script>
+<script defer src="universe/data.js"></script>
+<script defer src="universe/engine.js"></script>
+<script defer src="universe/camera.js"></script>
+<script defer src="universe/style.js"></script>
+<script defer src="universe/panel.js"></script>
+<script defer src="dashboard.js"></script>
+
 </head>
 <body>
 <a class="skip" href="#work">Skip to projects</a>
 <header><a class="logo" href="#top"><img width="35" height="35" src="mark.svg" alt="">Pramit M</a>
-<nav><a href="#work">Work</a><a href="#activity">Activity</a><a class="github" href="https://github.com/pramitm1910-droid">GitHub ↗</a>
+<nav><a href="#universe">Universe</a><a href="#work">Work</a><a href="#activity">Activity</a><a class="github" href="https://github.com/pramitm1910-droid">GitHub ↗</a>
 <button id="mode" hidden aria-label="Change appearance">◐</button></nav></header>
 <main id="top">
 <section class="intro">
@@ -22,10 +29,15 @@
 <div class="eyebrow"><span></span> SOFTWARE DEVELOPER</div>
 <h1>Pramit M<span>.</span></h1>
 <p>I build Mac utilities and offline tools, from browsing Android files in Finder to turning taps into shortcuts.</p>
-<a class="primary" href="#work">Explore projects <span>↓</span></a>
+<a class="primary" href="#universe">Explore activity <span>↓</span></a>
 </div>
 <figure><picture><source data-still media="(prefers-reduced-motion:reduce) and (prefers-color-scheme:light)" srcset="art/pramit-light-still.svg"><source data-dark media="(prefers-reduced-motion:reduce)" srcset="art/pramit-dark-still.svg"><source media="(prefers-color-scheme:light)" srcset="art/pramit-light.svg"><img src="art/pramit-dark.svg" alt="" width="720" height="430"></picture>
 <figcaption>01 &nbsp; / &nbsp; CONTOUR FIELD</figcaption></figure>
+</section>
+<section id="universe">
+<div class="sectionTitle"><h2>Contribution universe</h2><span>10 VIEWS</span></div>
+<div id="panel"><picture class="still"><source media="(prefers-color-scheme: dark)" srcset="art/skyline-dark.svg"><img width="1120" height="410" src="art/skyline-light.svg" alt="Thirteen weeks of daily contributions. Taller buildings represent more activity."></picture></div>
+<p class="source"><a href="daily.json">Daily counts ↗</a> · Public GitHub calendar · <span id="asof"></span></p>
 </section>
 <section id="work">
 <div class="sectionTitle"><h2>Selected projects</h2><span>01 — 03</span></div>
@@ -38,7 +50,7 @@
 <a href="https://github.com/pramitm1910-droid/Mountora">Repository ↗</a>
 <template><h2>Mountora</h2><p>Connect a compatible Android device and open it in Finder. The Beta 4 preview mounts storage read-only, so you can download files without modifying the phone.</p>
 <h4>Before installing</h4><p>Requires Apple silicon and macOS 26 or later. The preview is unnotarized. Check the project’s compatibility notes and the warning for older uploads.</p>
-<a href="https://pramitm1910-droid.github.io/Mountora/">Visit Mountora ↗</a> · <a href="https://github.com/pramitm1910-droid/Mountora/blob/main/COMPATIBILITY.md">Compatibility ↗</a></template></div></article>
+<a href="https://pramitm1910-droid.github.io/Mountora/">Visit Mountora ↗</a> · <a href="https://github.com/pramitm1910-droid/Mountora/blob/main/COMPATIBILITY.md">Compatibility ↗</a> · <a href="https://github.com/pramitm1910-droid/Mountora/releases">Releases ↗</a></template></div></article>
 <article id="knex">
 <div class="frame"><picture><source media="(prefers-color-scheme:light)" srcset="art/knex-light.svg"><img src="art/knex-dark.svg" alt="" width="720" height="430"></picture></div>
 <div class="info"><small>02 &nbsp; / &nbsp; PROJECT OVERVIEW</small><h3>Knex</h3>
@@ -52,17 +64,30 @@
 <p>Reconstruct a timeline from local system events and explain it offline.</p>
 <div class="stack">Python · Gemma · Ollama</div>
 <a href="https://github.com/pramitm1910-droid/sentinel">Repository ↗</a>
-<template><h2>Sentinel</h2><p>System logs can contain sensitive information. Sentinel’s design keeps the records and the model on the same machine.</p><h4>From evidence to explanation</h4><p>Python correlates local events. Gemma uses the resulting timeline to draft an explanation for a human to check. The public repository documents the prototype.</p><a href="https://github.com/pramitm1910-droid/sentinel">Explore the design ↗</a></template></div></article>
+<template><h2>Sentinel</h2><p>System logs can contain sensitive information. Sentinel’s design keeps the records and the model on the same machine.</p><h4>From evidence to explanation</h4><p>Python correlates local events. Gemma uses the resulting timeline to draft an explanation for a human to check. The public repository documents the prototype.</p><a href="https://github.com/pramitm1910-droid/sentinel">Explore the design ↗</a> · <a href="https://github.com/pramitm1910-droid/sentinel/blob/main/PROJECT.md">Project brief ↗</a></template></div></article>
 </div></section>
 <section id="activity">
 <div class="sectionTitle"><h2>GitHub activity</h2><span id="period"></span></div>
-<div id="plot" hidden data-series='{"start":"2026-09-15","end":"2026-12-14","publicRepositories":5,"stars":2,"contributions":86,"activeDays":18,"weekly":[0,2,0,12,7,9,8,0,0,0,0,1,47]}'>
+<div id="plot" hidden data-series='{"languages":{"Python":1,"Swift":1,"Unclassified":3},"start":"2026-09-15","end":"2026-12-14","publicRepositories":5,"stars":2,"contributions":86,"activeDays":18,"weekly":[0,2,0,12,7,9,8,0,0,0,0,1,47]}'>
 <dl></dl>
 <div class="chart" aria-label="Weekly contribution totals"></div>
 <output aria-live="polite">Choose a week to see its dates.</output>
 </div>
 <p id="fallback"><a href="https://github.com/pramitm1910-droid">View contributions on GitHub ↗</a></p>
 </section>
+<section id="connections">
+<div class="sectionTitle"><h2>Projects &amp; languages</h2><span>PUBLIC REPOSITORIES</span></div>
+<div class="pair"><div class="map">
+<h3>Shared technologies</h3>
+<svg viewBox="0 0 440 193" role="img" aria-label="Mountora and Knex share Swift and macOS. Sentinel is a separate Python project.">
+<g stroke="var(--lav)" fill="none" stroke-width="1.5"><path d="M117 33C185 33 150 65 225 65S295 33 336 33M117 97C185 97 150 65 225 65S295 97 336 97M117 161H336"/></g>
+<g fill="var(--accent)"><circle cx="117" cy="33" r="4"/><circle cx="117" cy="97" r="4"/><circle cx="117" cy="161" r="4"/><circle cx="225" cy="65" r="5"/></g>
+<g fill="currentColor" font-size="16"><text x="5" y="38">Mountora</text><text x="5" y="102">Knex</text><text x="5" y="166">Sentinel</text><text x="345" y="38">macOS</text><text x="345" y="102">Swift</text><text x="345" y="166">Python</text></g></svg>
+<p>Connections show tools used in each project.</p></div>
+<div><h3>Primary language</h3><div id="languages"></div><p>One count per public repository. GitHub leaves some projects unclassified.</p></div></div>
+</section>
+<section id="timeline"><div class="sectionTitle"><h2>Active days</h2><span>NEWEST FIRST</span></div>
+<div id="history"></div><button id="expand">Show all days</button></section>
 </main>
 <footer><a class="logo" href="#top"><img width="32" height="32" alt="" src="mark.svg">Pramit M</a><a href="https://github.com/pramitm1910-droid?tab=repositories">All repositories ↗</a></footer>
 <dialog aria-labelledby="projectTitle"><form method="dialog"><button aria-label="Close project">×</button></form><div id="detail"></div></dialog>

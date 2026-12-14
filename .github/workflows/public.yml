@@ -5,7 +5,7 @@ on:
     - cron: '17 3 * * *'
   push:
     branches: [main]
-    paths: ['docs/**', 'scripts/refresh.py', '.github/workflows/public.yml']
+    paths: ['docs/**', 'scripts/**', '.github/workflows/public.yml']
 permissions: {}
 concurrency:
   group: contour-public
@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build:
     if: github.repository == 'pramitm1910-droid/pramitm1910-droid' && github.ref == 'refs/heads/main' && github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 6
     permissions:
       contents: write
@@ -22,10 +22,14 @@ jobs:
         with:
           ref: main
       - name: Refresh public series
-        run: python3 scripts/refresh.py
+        run: |
+          python3.12 -m venv "$RUNNER_TEMP/contour"
+          "$RUNNER_TEMP/contour/bin/pip" install --only-binary=:all: --require-hashes -r scripts/requirements.txt
+          "$RUNNER_TEMP/contour/bin/python" scripts/refresh.py
+          "$RUNNER_TEMP/contour/bin/python" scripts/verify.py
       - name: Commit only the derived statistics
         run: |
-          git add -- assets/activity-dark.svg assets/activity-light.svg docs/activity.json docs/index.html
+          git add -- docs/art/skyline-dark.svg docs/art/skyline-light.svg docs/daily.json docs/universe/data.js assets/skyline-* assets/aurora-* assets/activity-dark.svg assets/activity-light.svg docs/activity.json docs/index.html
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public activity'
             git push origin HEAD:main
@@ -36,7 +40,7 @@ jobs:
           retention-days: 1
   publish:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       pages: write

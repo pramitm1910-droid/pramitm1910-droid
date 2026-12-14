@@ -1,4 +1,9 @@
 {
+  "languages": {
+    "Python": 1,
+    "Swift": 1,
+    "Unclassified": 3
+  },
   "start": "2026-09-15",
   "end": "2026-12-14",
   "publicRepositories": 5,
