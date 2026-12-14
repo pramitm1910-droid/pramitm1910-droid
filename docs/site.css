@@ -1,0 +1,63 @@
+:root{color-scheme:dark;--bg:#0d0f17;--panel:#151823;--ink:#f5f5fb;--muted:#aeb4c9;--line:#292e40;--accent:#89ead3;--lav:#b7abff;--coral:#ffb794;--plum:#dabaff;--grid:#79769826}
+:root[data-theme=light]{color-scheme:light;--bg:#fbfbfe;--panel:#f3f4fc;--ink:#171a2a;--muted:#515974;--line:#dbdfef;--accent:#086c63;--lav:#6248b7;--coral:#993820;--plum:#763aa4;--grid:#67689324}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1180px,89%);background:var(--bg);color:var(--ink);font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none;padding:0}
+a{text-decoration:none}a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--lav);outline-offset:5px}
+.skip{position:absolute;left:-500px}.skip:focus{top:15px;left:20px;z-index:10;background:var(--panel)}
+header,footer,.logo,nav,.primary,.sectionTitle,.eyebrow{display:flex;align-items:center}
+header,footer,.sectionTitle{justify-content:space-between}
+header{height:84px;border-bottom:1px solid var(--line)}
+.logo{gap:12px;font-size:19px;letter-spacing:-.05em;font-weight:650}
+nav{gap:34px;color:var(--muted);font-size:15px}
+.github{color:var(--ink)}
+#mode,form button{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;font-size:21px;background:var(--panel);line-height:1}
+.intro{display:grid;grid-template-columns:45% 55%;align-items:center;padding:clamp(48px,6vw,84px) 0}
+.eyebrow,figcaption,small,.sectionTitle span,.stack,output{font:12px/1.6 ui-monospace,Menlo,monospace;letter-spacing:.08em}
+.eyebrow{color:var(--accent);gap:11px}.eyebrow span{width:23px;height:2px;background:currentColor}
+h1,h2,h3,h4,p,figure,dl,dd{margin:0}
+h1{font-size:clamp(62px,8.1vw,112px);word-spacing:.065em;letter-spacing:-.062em;line-height:1.05;margin:21px 0}
+h1 span{color:var(--lav)}
+p{color:var(--muted)}
+.copy p{max-width:435px;font-size:clamp(18px,1.6vw,21px);letter-spacing:-.02em}
+.primary{margin-top:32px;padding:12px 20px;width:max-content;border-radius:100px;gap:28px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px}
+.primary:hover{background:var(--accent);color:var(--bg)}
+figure{position:relative}
+figure:before,.frame:before{content:"";position:absolute;inset:0;background:radial-gradient(var(--grid) 1px,transparent 1px) 0 0/16px 16px;mask-image:radial-gradient(ellipse,black 42%,transparent 74%)}
+picture img{display:block;width:100%;height:auto;position:relative}
+figcaption{position:absolute;bottom:1%;right:3%;font-size:10px;color:var(--muted);letter-spacing:.14em}
+section:not(.intro),footer{border-top:1px solid var(--line);padding:36px 0 56px}
+.sectionTitle{margin-bottom:26px;gap:14px;flex-wrap:wrap}
+h2,h3{font-size:clamp(28px,2.75vw,38px);letter-spacing:-.042em;line-height:1.15}
+.sectionTitle span,.stack,output{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+article{background:var(--panel);border:1px solid var(--line);border-radius:22px;position:relative;--tone:var(--accent);display:flex;flex-direction:column}
+#knex{--tone:var(--coral)}#sentinel{--tone:var(--plum)}
+.frame{position:relative;overflow:hidden;background:radial-gradient(ellipse at bottom,color-mix(in srgb,var(--tone) 8%,transparent),transparent 72%);border-bottom:1px solid var(--line);padding:3% 10%}
+.frame img{transition:transform .35s ease}
+.info{padding:clamp(18px,2vw,28px);display:flex;flex-direction:column;flex:1}
+small{font-size:11px;color:var(--tone)}
+h3{font-size:30px;margin:10px 0}
+.info p{font-size:16px;margin-bottom:24px}
+.stack{letter-spacing:0;margin-top:auto;font-size:13px}
+.info>a{width:max-content;position:relative;z-index:1;margin-top:18px;font-size:14px}
+.info h3 button{text-align:left;font:inherit;letter-spacing:inherit}
+.info h3 button:after{content:"";position:absolute;inset:0;border-radius:22px}
+.info h3 button:before{content:"+";position:absolute;bottom:20px;right:22px;color:var(--tone);font-size:23px;font-weight:400}
+article:hover,article:focus-within{border-color:var(--tone)}article:hover img{transform:scale(1.055)}
+dialog{max-width:min(530px,90%);padding:30px;background:var(--panel);border:1px solid var(--line);border-radius:22px;color:var(--ink)}
+dialog::backdrop{background:#050714c9}
+form button{float:right}dialog p{margin:15px 0 24px}dialog a,#fallback a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+dt{color:var(--muted);font-size:14px}dd{font-size:40px;font-weight:550;letter-spacing:-.04em}
+.chart{display:grid;grid-template-columns:repeat(13,1fr);gap:clamp(3px,1vw,13px);margin:22px 0 16px;background:repeating-linear-gradient(to top,var(--line) 0 1px,transparent 1px 25%)}
+.chart button{height:160px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;font:14px Menlo,monospace}
+.chart i{display:block;border-radius:6px;background:var(--lav);width:80%;min-height:4px}
+.chart button[aria-pressed=true] i,.chart button:hover i{background:var(--accent)}
+output{letter-spacing:0}footer>a:last-child{font-size:14px}
+@media(max-width:850px){.intro{grid-template-columns:1fr}.copy p{max-width:560px}figure{max-width:540px;margin:0 auto;width:100%}.cards{grid-template-columns:1fr}article{display:grid;grid-template-columns:40% 60%}.frame{display:grid;align-items:center;padding:5%;border:0}nav{gap:20px}}
+@media(max-width:560px){body{width:90%}header{height:70px}nav{gap:15px;font-size:14px}.github{display:none}.logo{font-size:17px;gap:7px}.logo img{width:29px;height:29px}h1{font-size:17vw}.intro{padding:42px 0 32px}.primary{margin-top:23px}article{display:flex}.frame{padding:2% 15%;border-bottom:1px solid var(--line)}.info{padding:22px}.chart button{font-size:11px}dl{grid-template-columns:1fr 1fr}dd{font-size:31px}figcaption{font-size:9px;bottom:-5px}section:not(.intro),footer{padding:28px 0 36px}.sectionTitle span{font-size:10px}}
+@media(max-width:355px){nav{gap:10px}nav a:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){.frame img{transition:none}article:hover img{transform:none}}
