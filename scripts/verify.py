@@ -38,3 +38,24 @@ for page in (root/'README.md',docs/'index.html'):
         if not ref.startswith(('https://','#')):assert (page.parent/ref).is_file(),ref
 print('Verified',len(days),'consecutive dates through',days[-1][0],sum(n for _,n in days),'contributions')
 print('Verified both themes, all 12 generated skyline and heatmap assets, language totals, weekly counts and local links')
+folder=root/'assets/orbit'
+stars=json.loads((folder/'stars.json').read_text())
+assert [s[:2] for s in stars]==[d for d in days[-91:] if d[1]]
+assert len(set((s[2],s[3]) for s in stars))==len(stars)
+assert f"**{sum(n for _,n in days)} contributions** on **{sum(n>0 for _,n in days)} active days**" in (root/'README.md').read_text()
+for theme in ('light','dark'):
+    for ext in ('gif','png'):
+        with Image.open(folder/f'galaxy-{theme}.{ext}') as im:
+            assert im.size==(1200,352)
+            if ext=='gif':
+                assert 'loop' not in im.info
+                if stars:assert im.n_frames>1
+                for i in range(im.n_frames):im.seek(i);im.load()
+            else:im.verify()
+print('Verified constellation dates, counts, stills and animated sequences')
+
+for theme in ('light','dark'):
+    with Image.open(folder/f'year-{theme}.png') as im:
+        assert im.size==(1200,426)
+        im.verify()
+assert f'{days[0][0]} – {days[-1][0]}' in (root/'README.md').read_text()

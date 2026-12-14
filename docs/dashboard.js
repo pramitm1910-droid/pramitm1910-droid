@@ -20,7 +20,11 @@
  }
  el('asof').textContent='Through '+data.end;
  applyDesign(current());
- const ui=ContourPanel(panel,data.days,current(),store);
+ const initial=current();
+ if(new URLSearchParams(location.search).get('view')==='skyline'){
+   Object.assign(initial,{mode:1,range:'Year',filter:'All days'})
+ }
+ const ui=ContourPanel(panel,data.days,initial,store);
  new MutationObserver(()=>{
    appearance=document.documentElement.dataset.theme;applyDesign(current());ui.set(current())
  }).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});

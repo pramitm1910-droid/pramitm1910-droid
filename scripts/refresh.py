@@ -73,6 +73,8 @@ if __name__=='__main__':
     calendar=data.pop('calendar')
     snapshot=dict(days=calendar,**data)
     generate(BASE,calendar)
+    from constellations import render
+    render(BASE,calendar,data)
     output={BASE/'docs'/'universe'/'data.js':'globalThis.ContourSnapshot='+json.dumps(snapshot,separators=(',',':'))+';\n',
             BASE/'docs'/'daily.json':json.dumps(snapshot,indent=2)+'\n',BASE/'docs'/'activity.json':json.dumps(data,indent=2)+'\n'}
     index=BASE/'docs'/'index.html'
