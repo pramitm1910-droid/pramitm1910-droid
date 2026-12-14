@@ -1,8 +1,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/hero-dark.gif">
   <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/hero-light.gif">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Pramit M — Mac utilities and offline tools" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-still.svg">
+  <img alt="Pramit M — Mac utilities and offline tools" src="assets/hero-light-still.svg" width="100%">
 </picture>
 
 I build Mac utilities in Swift. I like starting with something you can do with your hands, like plugging in a phone or tapping a Mac.

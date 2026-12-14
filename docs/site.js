@@ -11,7 +11,10 @@ function appearance(){
   const next={system:'dark',dark:'light',light:'system'}[choice];
   theme.title='Using '+choice+' appearance. Switch to '+next;
   theme.setAttribute('aria-label',theme.title);
-  document.querySelectorAll('picture source').forEach(source=>source.media=light?'all':'not all');
+  document.querySelectorAll('picture source:not([data-dark])').forEach(source=>{
+    const rule=source.hasAttribute('data-still')?'(prefers-reduced-motion: reduce)':'all';
+    source.media=light?rule:'not all';
+  });
 }
 theme.hidden=false;
 theme.onclick=()=>{choice={system:'dark',dark:'light',light:'system'}[choice];appearance()};
