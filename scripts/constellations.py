@@ -18,6 +18,8 @@ def render(base,days,stats):
     assert all(15<x<1184 and 15<y<337 for _,_,x,y in stars)
     (folder/'stars.json').write_text(json.dumps(stars,indent=1)+'\n')
     for theme in ('dark','light'):
+        from observatory import render as draw_map
+        draw_map(folder,days,theme)
         from towers import paint
         paint(folder,days,theme)
         dark=theme=='dark'

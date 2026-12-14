@@ -7,14 +7,12 @@
 
 I build Mac utilities in Swift. I like starting with something you can do with your hands, like plugging in a phone or tapping a Mac.
 
-Bright stars trace the last 13 weeks. Lines connect active days in the same month.
-
-<a href="https://pramitm1910-droid.github.io/pramitm1910-droid/?view=skyline#universe">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit/year-dark.png">
-    <img alt="Explore the interactive skyline. Each tile is a day, with taller towers for more contributions. Weeks run left to right." src="assets/orbit/year-light.png" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/orbit/map-dark.gif">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/orbit/map-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit/map-dark.svg">
+  <img alt="My year on GitHub. Each column is a week, starting on Sunday. Larger stars mark days with more contributions." src="assets/orbit/map-light.svg" width="100%">
+</picture>
 
 <!-- constellation:start -->
 
@@ -22,7 +20,7 @@ Bright stars trace the last 13 weeks. Lines connect active days in the same mont
 
 <!-- constellation:end -->
 
-One tile per day, height proportional to contributions. [Explore the skyline ↗](https://pramitm1910-droid.github.io/pramitm1910-droid/?view=skyline#universe)
+Each star marks an active day. Lines join nearby days in the same month. [Dark map](assets/orbit/map-dark.svg) · [Light map](assets/orbit/map-light.svg)
 
 ## Projects
 

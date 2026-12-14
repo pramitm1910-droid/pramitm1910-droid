@@ -59,3 +59,38 @@ for theme in ('light','dark'):
         assert im.size==(1200,426)
         im.verify()
 assert f'{days[0][0]} – {days[-1][0]}' in (root/'README.md').read_text()
+
+# Validate all dates, including zeroes, independently of the renderer.
+import math
+offset=(date.fromisoformat(days[0][0]).weekday()+1)%7
+weeks=(offset+len(days)-1)//7
+coords=[(round(83+1316*((offset+i)//7)/weeks),69+35*((offset+i)%7)) for i in range(len(days))]
+lit=[i for i,(_,n) in enumerate(days) if n]
+expected=[(*coords[i],*coords[j]) for i,j in zip(lit,lit[1:]) if j-i<=10 and days[i][0][:7]==days[j][0][:7]]
+assert 'map-dark.gif' in (root/'README.md').read_text() and 'skyline' not in (root/'README.md').read_text().lower()
+for theme in ('light','dark'):
+    tree=ET.parse(folder/f'map-{theme}.svg')
+    groups=tree.findall('./{*}g')
+    assert len(groups)==len(days)
+    for group,(day,n),(x,y) in zip(groups,days,coords):
+        assert group.find('{*}title').text==f'{day} · {n}'
+        point=group.find('{*}circle')
+        assert (int(point.get('cx')),int(point.get('cy')))==(x,y)
+        assert (group.find('{*}polygon') is not None)==bool(n)
+        radius=3.7+4.5*math.sqrt(n/max(c for _,c in days)) if n else 2.55
+        assert abs(float(point.get('r'))-radius)<.006
+    assert [tuple(int(line.get(k)) for k in ('x1','y1','x2','y2')) for line in tree.findall('./{*}line')]==expected
+    assert 15<=len(tree.findall('./{*}text'))<=16
+    gif=folder/f'map-{theme}.gif'
+    assert gif.stat().st_size<2000000
+    with Image.open(gif) as im:
+        assert im.size==(1440,326) and 'loop' not in im.info
+        if lit:assert im.n_frames>1
+        initial=im.convert('RGB').tobytes()
+        duration=0
+        for i in range(im.n_frames):
+            im.seek(i)
+            im.load()
+            duration+=im.info.get('duration',0)
+        assert duration<=5000 and initial==im.convert('RGB').tobytes()
+        print(theme,len(lit),'stars,',len(expected),'links,',im.n_frames,'frames,',duration,'ms')
