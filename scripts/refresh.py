@@ -69,6 +69,9 @@ def graphic(s,dark):
     return ''.join(a)+'</svg>\n'
 if __name__=='__main__':
     data=collect()
+    from daily_gate import cycle
+    if data['end'] < cycle(datetime.now(timezone.utc)):
+        raise ValueError('Public dates have not caught up to the current daily cycle')
     from art import generate
     calendar=data.pop('calendar')
     snapshot=dict(days=calendar,**data)
