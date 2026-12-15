@@ -2,6 +2,38 @@
 globalThis.ContourEngine=(()=>{
  const names=['Aurora Heatmap','Isometric Skyline','Cyber City','Contribution Galaxy','Activity Terrain','Orbital Calendar','Arcade','Matrix','Holographic','Developer Timeline'];
  const themes={
+
+ "Celestial Breathing": [
+  "#090c2a",
+  "#6ceaff",
+  "#ffa0cb"
+ ],
+ "Water Breathing": [
+  "#031430",
+  "#57ffff",
+  "#87b8ff"
+ ],
+ "Flame Breathing": [
+  "#230b24",
+  "#ffbd49",
+  "#ff6251"
+ ],
+ "Moon Breathing": [
+  "#140d35",
+  "#d2caff",
+  "#b98dff"
+ ],
+ "Thunder Breathing": [
+  "#0c1025",
+  "#ffed7b",
+  "#ffb134"
+ ],
+ "Flower Breathing": [
+  "#30143b",
+  "#ffaddb",
+  "#ffd1aa"
+ ]
+,
  'Aurora Obsidian':['#090f1d','#9488ff','#43efcf'],
  'Tokyo Night':['#16182a','#728df9','#f695de'],
  'Catppuccin Mocha':['#1e1e2e','#cba6f7','#f9e2af'],

@@ -29,7 +29,7 @@ jobs:
           "$RUNNER_TEMP/contour/bin/python" scripts/verify.py
       - name: Commit only the derived statistics
         run: |
-          git add -- README.md assets/orbit/map-*.svg assets/orbit/map-*.gif assets/orbit/year-*.png assets/orbit/stars.json assets/orbit/galaxy-* docs/art/skyline-dark.svg docs/art/skyline-light.svg docs/daily.json docs/universe/data.js assets/skyline-* assets/aurora-* assets/activity-dark.svg assets/activity-light.svg docs/activity.json docs/index.html
+          git add -- README.md docs/sky/*-map.gif docs/sky/*-map.svg assets/orbit/map-*.svg assets/orbit/map-*.gif assets/orbit/year-*.png assets/orbit/stars.json assets/orbit/galaxy-* docs/art/skyline-dark.svg docs/art/skyline-light.svg docs/daily.json docs/universe/data.js assets/skyline-* assets/aurora-* assets/activity-dark.svg assets/activity-light.svg docs/activity.json docs/index.html
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public activity'
             git push origin HEAD:main

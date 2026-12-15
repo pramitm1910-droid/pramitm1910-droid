@@ -67,7 +67,7 @@ weeks=(offset+len(days)-1)//7
 coords=[(round(83+1316*((offset+i)//7)/weeks),69+35*((offset+i)%7)) for i in range(len(days))]
 lit=[i for i,(_,n) in enumerate(days) if n]
 expected=[(*coords[i],*coords[j]) for i,j in zip(lit,lit[1:]) if j-i<=10 and days[i][0][:7]==days[j][0][:7]]
-assert 'map-dark.gif' in (root/'README.md').read_text() and 'skyline' not in (root/'README.md').read_text().lower()
+assert 'celestial-dark-map.gif' in (root/'README.md').read_text() and 'skyline' not in (root/'README.md').read_text().lower()
 for theme in ('light','dark'):
     tree=ET.parse(folder/f'map-{theme}.svg')
     groups=tree.findall('./{*}g')
@@ -94,3 +94,42 @@ for theme in ('light','dark'):
             duration+=im.info.get('duration',0)
         assert duration<=5000 and initial==im.convert('RGB').tobytes()
         print(theme,len(lit),'stars,',len(expected),'links,',im.n_frames,'frames,',duration,'ms')
+
+from forms import FORMS
+import hashlib
+for key in FORMS:
+    for mode in ('light','dark'):
+        total=0
+        for kind,size in [('hero',(1200,404)),('map',(1440,326)),('worlds',(1200,292))]:
+            asset=docs/'sky'/f'{key}-{mode}-{kind}'
+            tree=ET.parse(asset.with_suffix('.svg'))
+            assert (int(tree.getroot().get('width')),int(tree.getroot().get('height')))==size
+            assert not tree.findall('.//{*}script')
+            if kind=='map':
+                groups=tree.findall('./{*}g')
+                assert [g.find('{*}title').text for g in groups]==[f'{day} · {n}' for day,n in days]
+                for g,(x,y),(_,n) in zip(groups,coords,days):
+                    pt=g.find('{*}circle')
+                    assert (int(pt.get('cx')),int(pt.get('cy')))==(x,y)
+                    assert (g.find('{*}polygon') is not None)==bool(n)
+                    assert abs(float(pt.get('r'))-(3.7+4.5*math.sqrt(n/max(v for _,v in days)) if n else 2.55))<.006
+                links=[]
+                for line in tree.findall('./{*}polyline'):
+                    if line.get('stroke-width')!='1.4':continue
+                    pts=line.get('points').split()
+                    links.append(tuple(float(i) for v in [pts[0],pts[-1]] for i in v.split(',')))
+                assert links==expected
+            else:
+                assert tree.find('{*}image').get('{http://www.w3.org/1999/xlink}href').startswith('data:image/jpeg;base64,')
+            gif=asset.with_suffix('.gif')
+            total+=gif.stat().st_size
+            with Image.open(gif) as im:
+                assert im.size==size and 'loop' not in im.info
+                duration=0
+                unique=set()
+                for i in range(im.n_frames):
+                    im.seek(i)
+                    duration+=im.info['duration']
+                    unique.add(hashlib.sha256(im.convert('RGB').tobytes()).digest())
+                assert 0<duration<5000 and len(unique)>5
+        print(key,mode,'verified 3 GIFs and 3 stills,',total,'animated bytes')

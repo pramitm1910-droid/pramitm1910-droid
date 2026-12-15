@@ -20,6 +20,9 @@ def render(base,days,stats):
     for theme in ('dark','light'):
         from observatory import render as draw_map
         draw_map(folder,days,theme)
+        from forms import FORMS
+        for key in FORMS:
+            draw_map(base/'docs/sky',days,theme,key)
         from towers import paint
         paint(folder,days,theme)
         dark=theme=='dark'

@@ -78,3 +78,21 @@ output{letter-spacing:0}footer>a:last-child{font-size:14px}
 @media(max-width:398px){.chart{grid-template-columns:repeat(13,minmax(24px,1fr));gap:1px;overflow-x:auto;padding:6px 0}.chart button:focus-visible{outline-offset:-3px}}
 
 .still img{display:block;width:100%;height:auto;border-radius:18px}
+
+/* Celestial Breathing */
+.visually-hidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+section.intro{display:block;padding:22px 0 32px}
+.vista{display:block;width:100%;height:auto;border-radius:16px}
+.skybar{display:flex;gap:14px;align-items:center;margin:18px 0;flex-wrap:wrap}
+.skybar label{color:var(--muted)}
+.skybar select,.skybar button{font:inherit;background:var(--panel);border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:8px 12px}
+.skybar select{max-width:100%}
+#kana{font-family:serif;color:var(--lav);letter-spacing:.28em}
+#replay{margin-left:auto}
+.intro>p{color:var(--muted);max-width:65ch}
+.cards article .frame{display:block;position:relative;aspect-ratio:400/216;width:100%;padding:0;overflow:hidden;align-self:center}
+.cards .frame img{position:absolute;display:block;top:0;width:300%;max-width:none;height:auto;left:0;transform:none}
+#knex .frame img{left:-100%}
+#sentinel .frame img{left:-200%}
+#activity .vista{margin:18px 0}
+@media(max-width:580px){.skybar{gap:8px;font-size:14px}.skybar label,#kana{display:none}.skybar select{flex:1;min-width:0}.vista{border-radius:9px}}
