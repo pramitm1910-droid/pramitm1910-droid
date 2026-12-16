@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 326" width="1440" height="326" role="img">
-<title>Contribution map · 2025-12-14 to 2026-12-15 · 92 contributions</title>
+<title>Contribution map · 2025-12-14 to 2026-12-16 · 97 contributions</title>
 <desc>Weeks run left to right. Brighter, larger stars show higher counts. Lines join successive active dates within ten days in one month.</desc>
 <rect width="1440" height="326" fill="#080d1c"/>
 <defs><radialGradient id="g4"><stop stop-color="#5541bf"/><stop offset=".45" stop-color="#5541bf" stop-opacity=".30"/><stop offset="1" stop-color="#5541bf" stop-opacity="0"/></radialGradient></defs><ellipse cx="232" cy="251" rx="484" ry="198" fill="url(#g4)" opacity="0.21"/>
@@ -489,26 +489,27 @@
 <defs><radialGradient id="g488"><stop stop-color="#9488ff"/><stop offset=".45" stop-color="#9488ff" stop-opacity=".30"/><stop offset="1" stop-color="#9488ff" stop-opacity="0"/></radialGradient></defs><ellipse cx="1197" cy="256" rx="91" ry="128" fill="url(#g488)" opacity="0.23"/>
 <defs><radialGradient id="g489"><stop stop-color="#9488ff"/><stop offset=".45" stop-color="#9488ff" stop-opacity=".30"/><stop offset="1" stop-color="#9488ff" stop-opacity="0"/></radialGradient></defs><ellipse cx="1222" cy="174" rx="91" ry="128" fill="url(#g489)" opacity="0.23"/>
 <defs><radialGradient id="g490"><stop stop-color="#9488ff"/><stop offset=".45" stop-color="#9488ff" stop-opacity=".30"/><stop offset="1" stop-color="#9488ff" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="210" rx="91" ry="128" fill="url(#g490)" opacity="0.23"/>
-<defs><radialGradient id="g491"><stop stop-color="#9488ff"/><stop offset=".45" stop-color="#9488ff" stop-opacity=".30"/><stop offset="1" stop-color="#9488ff" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="104" rx="91" ry="128" fill="url(#g491)" opacity="0.23"/>
-<defs><radialGradient id="g492"><stop stop-color="#79aaef"/><stop offset=".45" stop-color="#79aaef" stop-opacity=".30"/><stop offset="1" stop-color="#79aaef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1095" cy="209" rx="30" ry="30" fill="url(#g492)" opacity="0.65"/>
-<defs><radialGradient id="g493"><stop stop-color="#6eb9e8"/><stop offset=".45" stop-color="#6eb9e8" stop-opacity=".30"/><stop offset="1" stop-color="#6eb9e8" stop-opacity="0"/></radialGradient></defs><ellipse cx="1146" cy="174" rx="33" ry="33" fill="url(#g493)" opacity="0.65"/>
+<defs><radialGradient id="g491"><stop stop-color="#9488ff"/><stop offset=".45" stop-color="#9488ff" stop-opacity=".30"/><stop offset="1" stop-color="#9488ff" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="110" rx="91" ry="128" fill="url(#g491)" opacity="0.23"/>
+<defs><radialGradient id="g492"><stop stop-color="#7aa9ef"/><stop offset=".45" stop-color="#7aa9ef" stop-opacity=".30"/><stop offset="1" stop-color="#7aa9ef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1095" cy="209" rx="30" ry="30" fill="url(#g492)" opacity="0.65"/>
+<defs><radialGradient id="g493"><stop stop-color="#6fb7e9"/><stop offset=".45" stop-color="#6fb7e9" stop-opacity=".30"/><stop offset="1" stop-color="#6fb7e9" stop-opacity="0"/></radialGradient></defs><ellipse cx="1146" cy="174" rx="33" ry="33" fill="url(#g493)" opacity="0.65"/>
 <defs><radialGradient id="g494"><stop stop-color="#81a0f4"/><stop offset=".45" stop-color="#81a0f4" stop-opacity=".30"/><stop offset="1" stop-color="#81a0f4" stop-opacity="0"/></radialGradient></defs><ellipse cx="1146" cy="209" rx="28" ry="28" fill="url(#g494)" opacity="0.65"/>
-<defs><radialGradient id="g495"><stop stop-color="#69bee6"/><stop offset=".45" stop-color="#69bee6" stop-opacity=".30"/><stop offset="1" stop-color="#69bee6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1146" cy="279" rx="35" ry="35" fill="url(#g495)" opacity="0.65"/>
-<defs><radialGradient id="g496"><stop stop-color="#79aaef"/><stop offset=".45" stop-color="#79aaef" stop-opacity=".30"/><stop offset="1" stop-color="#79aaef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="104" rx="30" ry="30" fill="url(#g496)" opacity="0.65"/>
-<defs><radialGradient id="g497"><stop stop-color="#6eb9e8"/><stop offset=".45" stop-color="#6eb9e8" stop-opacity=".30"/><stop offset="1" stop-color="#6eb9e8" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="174" rx="33" ry="33" fill="url(#g497)" opacity="0.65"/>
+<defs><radialGradient id="g495"><stop stop-color="#6abde6"/><stop offset=".45" stop-color="#6abde6" stop-opacity=".30"/><stop offset="1" stop-color="#6abde6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1146" cy="279" rx="34" ry="34" fill="url(#g495)" opacity="0.65"/>
+<defs><radialGradient id="g496"><stop stop-color="#7aa9ef"/><stop offset=".45" stop-color="#7aa9ef" stop-opacity=".30"/><stop offset="1" stop-color="#7aa9ef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="104" rx="30" ry="30" fill="url(#g496)" opacity="0.65"/>
+<defs><radialGradient id="g497"><stop stop-color="#6fb7e9"/><stop offset=".45" stop-color="#6fb7e9" stop-opacity=".30"/><stop offset="1" stop-color="#6fb7e9" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="174" rx="33" ry="33" fill="url(#g497)" opacity="0.65"/>
 <defs><radialGradient id="g498"><stop stop-color="#81a0f4"/><stop offset=".45" stop-color="#81a0f4" stop-opacity=".30"/><stop offset="1" stop-color="#81a0f4" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="209" rx="28" ry="28" fill="url(#g498)" opacity="0.65"/>
-<defs><radialGradient id="g499"><stop stop-color="#79aaef"/><stop offset=".45" stop-color="#79aaef" stop-opacity=".30"/><stop offset="1" stop-color="#79aaef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="244" rx="30" ry="30" fill="url(#g499)" opacity="0.65"/>
-<defs><radialGradient id="g500"><stop stop-color="#79aaef"/><stop offset=".45" stop-color="#79aaef" stop-opacity=".30"/><stop offset="1" stop-color="#79aaef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1197" cy="174" rx="30" ry="30" fill="url(#g500)" opacity="0.65"/>
-<defs><radialGradient id="g501"><stop stop-color="#61c8e1"/><stop offset=".45" stop-color="#61c8e1" stop-opacity=".30"/><stop offset="1" stop-color="#61c8e1" stop-opacity="0"/></radialGradient></defs><ellipse cx="1197" cy="279" rx="37" ry="37" fill="url(#g501)" opacity="0.65"/>
-<defs><radialGradient id="g502"><stop stop-color="#5ecddf"/><stop offset=".45" stop-color="#5ecddf" stop-opacity=".30"/><stop offset="1" stop-color="#5ecddf" stop-opacity="0"/></radialGradient></defs><ellipse cx="1222" cy="174" rx="38" ry="38" fill="url(#g502)" opacity="0.65"/>
+<defs><radialGradient id="g499"><stop stop-color="#7aa9ef"/><stop offset=".45" stop-color="#7aa9ef" stop-opacity=".30"/><stop offset="1" stop-color="#7aa9ef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1171" cy="244" rx="30" ry="30" fill="url(#g499)" opacity="0.65"/>
+<defs><radialGradient id="g500"><stop stop-color="#7aa9ef"/><stop offset=".45" stop-color="#7aa9ef" stop-opacity=".30"/><stop offset="1" stop-color="#7aa9ef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1197" cy="174" rx="30" ry="30" fill="url(#g500)" opacity="0.65"/>
+<defs><radialGradient id="g501"><stop stop-color="#63c7e2"/><stop offset=".45" stop-color="#63c7e2" stop-opacity=".30"/><stop offset="1" stop-color="#63c7e2" stop-opacity="0"/></radialGradient></defs><ellipse cx="1197" cy="279" rx="36" ry="36" fill="url(#g501)" opacity="0.65"/>
+<defs><radialGradient id="g502"><stop stop-color="#5fcbe0"/><stop offset=".45" stop-color="#5fcbe0" stop-opacity=".30"/><stop offset="1" stop-color="#5fcbe0" stop-opacity="0"/></radialGradient></defs><ellipse cx="1222" cy="174" rx="37" ry="37" fill="url(#g502)" opacity="0.65"/>
 <defs><radialGradient id="g503"><stop stop-color="#81a0f4"/><stop offset=".45" stop-color="#81a0f4" stop-opacity=".30"/><stop offset="1" stop-color="#81a0f4" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="104" rx="28" ry="28" fill="url(#g503)" opacity="0.65"/>
-<defs><radialGradient id="g504"><stop stop-color="#69bee6"/><stop offset=".45" stop-color="#69bee6" stop-opacity=".30"/><stop offset="1" stop-color="#69bee6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="139" rx="35" ry="35" fill="url(#g504)" opacity="0.65"/>
-<defs><radialGradient id="g505"><stop stop-color="#65c3e3"/><stop offset=".45" stop-color="#65c3e3" stop-opacity=".30"/><stop offset="1" stop-color="#65c3e3" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="174" rx="36" ry="36" fill="url(#g505)" opacity="0.65"/>
-<defs><radialGradient id="g506"><stop stop-color="#5ecddf"/><stop offset=".45" stop-color="#5ecddf" stop-opacity=".30"/><stop offset="1" stop-color="#5ecddf" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="244" rx="38" ry="38" fill="url(#g506)" opacity="0.65"/>
-<defs><radialGradient id="g507"><stop stop-color="#65c3e3"/><stop offset=".45" stop-color="#65c3e3" stop-opacity=".30"/><stop offset="1" stop-color="#65c3e3" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="279" rx="36" ry="36" fill="url(#g507)" opacity="0.65"/>
-<defs><radialGradient id="g508"><stop stop-color="#69bee6"/><stop offset=".45" stop-color="#69bee6" stop-opacity=".30"/><stop offset="1" stop-color="#69bee6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="69" rx="35" ry="35" fill="url(#g508)" opacity="0.65"/>
+<defs><radialGradient id="g504"><stop stop-color="#6abde6"/><stop offset=".45" stop-color="#6abde6" stop-opacity=".30"/><stop offset="1" stop-color="#6abde6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="139" rx="34" ry="34" fill="url(#g504)" opacity="0.65"/>
+<defs><radialGradient id="g505"><stop stop-color="#66c2e4"/><stop offset=".45" stop-color="#66c2e4" stop-opacity=".30"/><stop offset="1" stop-color="#66c2e4" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="174" rx="35" ry="35" fill="url(#g505)" opacity="0.65"/>
+<defs><radialGradient id="g506"><stop stop-color="#5fcbe0"/><stop offset=".45" stop-color="#5fcbe0" stop-opacity=".30"/><stop offset="1" stop-color="#5fcbe0" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="244" rx="37" ry="37" fill="url(#g506)" opacity="0.65"/>
+<defs><radialGradient id="g507"><stop stop-color="#66c2e4"/><stop offset=".45" stop-color="#66c2e4" stop-opacity=".30"/><stop offset="1" stop-color="#66c2e4" stop-opacity="0"/></radialGradient></defs><ellipse cx="1374" cy="279" rx="35" ry="35" fill="url(#g507)" opacity="0.65"/>
+<defs><radialGradient id="g508"><stop stop-color="#6abde6"/><stop offset=".45" stop-color="#6abde6" stop-opacity=".30"/><stop offset="1" stop-color="#6abde6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="69" rx="34" ry="34" fill="url(#g508)" opacity="0.65"/>
 <defs><radialGradient id="g509"><stop stop-color="#43efcf"/><stop offset=".45" stop-color="#43efcf" stop-opacity=".30"/><stop offset="1" stop-color="#43efcf" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="104" rx="45" ry="45" fill="url(#g509)" opacity="0.65"/>
-<defs><radialGradient id="g510"><stop stop-color="#69bee6"/><stop offset=".45" stop-color="#69bee6" stop-opacity=".30"/><stop offset="1" stop-color="#69bee6" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="139" rx="35" ry="35" fill="url(#g510)" opacity="0.65"/>
+<defs><radialGradient id="g510"><stop stop-color="#63c7e2"/><stop offset=".45" stop-color="#63c7e2" stop-opacity=".30"/><stop offset="1" stop-color="#63c7e2" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="139" rx="36" ry="36" fill="url(#g510)" opacity="0.65"/>
+<defs><radialGradient id="g511"><stop stop-color="#7aa9ef"/><stop offset=".45" stop-color="#7aa9ef" stop-opacity=".30"/><stop offset="1" stop-color="#7aa9ef" stop-opacity="0"/></radialGradient></defs><ellipse cx="1399" cy="174" rx="30" ry="30" fill="url(#g511)" opacity="0.65"/>
 <line x1="1146" y1="174" x2="1146" y2="209" stroke="#d2d2ff" opacity="0.715" stroke-width="1.5"/>
 <line x1="1146" y1="209" x2="1146" y2="279" stroke="#d2d2ff" opacity="0.68" stroke-width="1.5"/>
 <line x1="1146" y1="279" x2="1171" y2="104" stroke="#d2d2ff" opacity="0.68" stroke-width="1.5"/>
@@ -525,6 +526,7 @@
 <line x1="1374" y1="279" x2="1399" y2="69" stroke="#d2d2ff" opacity="0.715" stroke-width="1.5"/>
 <line x1="1399" y1="69" x2="1399" y2="104" stroke="#d2d2ff" opacity="0.715" stroke-width="1.5"/>
 <line x1="1399" y1="104" x2="1399" y2="139" stroke="#d2d2ff" opacity="0.715" stroke-width="1.5"/>
+<line x1="1399" y1="139" x2="1399" y2="174" stroke="#d2d2ff" opacity="0.715" stroke-width="1.5"/>
 <g><title>2025-12-14 · 0</title>
 <circle cx="83" cy="69" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
@@ -1378,9 +1380,9 @@
 <circle cx="1095" cy="174" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-09-24 · 2</title>
-<polygon fill="#98bef3" points="1095,198 1097,207 1104,209 1097,211 1095,220 1093,211 1086,209 1093,207"/>
-<circle cx="1095" cy="209" r="5.2" fill="#98bef3" opacity="1"/>
-<circle cx="1095" cy="209" r="2.96" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#99bdf3" points="1095,198 1097,207 1104,209 1097,211 1095,220 1093,211 1086,209 1093,207"/>
+<circle cx="1095" cy="209" r="5.16" fill="#99bdf3" opacity="1"/>
+<circle cx="1095" cy="209" r="2.94" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-09-25 · 0</title>
 <circle cx="1095" cy="244" r="2.55" fill="#8095bb" opacity="0.83"/>
@@ -1419,48 +1421,48 @@
 <circle cx="1146" cy="139" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-07 · 4</title>
-<polygon fill="#90c9ee" points="1146,162 1148,172 1156,174 1148,176 1146,186 1144,176 1136,174 1144,172"/>
-<circle cx="1146" cy="174" r="5.82" fill="#90c9ee" opacity="1"/>
-<circle cx="1146" cy="174" r="3.32" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#91c7ef" points="1146,162 1148,172 1156,174 1148,176 1146,186 1144,176 1136,174 1144,172"/>
+<circle cx="1146" cy="174" r="5.76" fill="#91c7ef" opacity="1"/>
+<circle cx="1146" cy="174" r="3.28" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-08 · 1</title>
 <polygon fill="#9eb6f7" points="1146,198 1148,207 1155,209 1148,211 1146,220 1144,211 1137,209 1144,207"/>
-<circle cx="1146" cy="209" r="4.76" fill="#9eb6f7" opacity="1"/>
-<circle cx="1146" cy="209" r="2.71" fill="#f0f6ff" opacity="1"/>
+<circle cx="1146" cy="209" r="4.73" fill="#9eb6f7" opacity="1"/>
+<circle cx="1146" cy="209" r="2.7" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-09 · 0</title>
 <circle cx="1146" cy="244" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-10 · 5</title>
-<polygon fill="#8ccdec" points="1146,267 1148,277 1156,279 1148,281 1146,291 1144,281 1136,279 1144,277"/>
-<circle cx="1146" cy="279" r="6.07" fill="#8ccdec" opacity="1"/>
-<circle cx="1146" cy="279" r="3.46" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#8dccec" points="1146,267 1148,277 1156,279 1148,281 1146,291 1144,281 1136,279 1144,277"/>
+<circle cx="1146" cy="279" r="6.01" fill="#8dccec" opacity="1"/>
+<circle cx="1146" cy="279" r="3.43" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-11 · 0</title>
 <circle cx="1171" cy="69" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-12 · 2</title>
-<polygon fill="#98bef3" points="1171,93 1173,102 1180,104 1173,106 1171,115 1169,106 1162,104 1169,102"/>
-<circle cx="1171" cy="104" r="5.2" fill="#98bef3" opacity="1"/>
-<circle cx="1171" cy="104" r="2.96" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#99bdf3" points="1171,93 1173,102 1180,104 1173,106 1171,115 1169,106 1162,104 1169,102"/>
+<circle cx="1171" cy="104" r="5.16" fill="#99bdf3" opacity="1"/>
+<circle cx="1171" cy="104" r="2.94" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-13 · 0</title>
 <circle cx="1171" cy="139" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-14 · 4</title>
-<polygon fill="#90c9ee" points="1171,162 1173,172 1181,174 1173,176 1171,186 1169,176 1161,174 1169,172"/>
-<circle cx="1171" cy="174" r="5.82" fill="#90c9ee" opacity="1"/>
-<circle cx="1171" cy="174" r="3.32" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#91c7ef" points="1171,162 1173,172 1181,174 1173,176 1171,186 1169,176 1161,174 1169,172"/>
+<circle cx="1171" cy="174" r="5.76" fill="#91c7ef" opacity="1"/>
+<circle cx="1171" cy="174" r="3.28" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-15 · 1</title>
 <polygon fill="#9eb6f7" points="1171,198 1173,207 1180,209 1173,211 1171,220 1169,211 1162,209 1169,207"/>
-<circle cx="1171" cy="209" r="4.76" fill="#9eb6f7" opacity="1"/>
-<circle cx="1171" cy="209" r="2.71" fill="#f0f6ff" opacity="1"/>
+<circle cx="1171" cy="209" r="4.73" fill="#9eb6f7" opacity="1"/>
+<circle cx="1171" cy="209" r="2.7" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-16 · 2</title>
-<polygon fill="#98bef3" points="1171,233 1173,242 1180,244 1173,246 1171,255 1169,246 1162,244 1169,242"/>
-<circle cx="1171" cy="244" r="5.2" fill="#98bef3" opacity="1"/>
-<circle cx="1171" cy="244" r="2.96" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#99bdf3" points="1171,233 1173,242 1180,244 1173,246 1171,255 1169,246 1162,244 1169,242"/>
+<circle cx="1171" cy="244" r="5.16" fill="#99bdf3" opacity="1"/>
+<circle cx="1171" cy="244" r="2.94" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-17 · 0</title>
 <circle cx="1171" cy="279" r="2.55" fill="#8095bb" opacity="0.83"/>
@@ -1475,9 +1477,9 @@
 <circle cx="1197" cy="139" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-21 · 2</title>
-<polygon fill="#98bef3" points="1197,163 1199,172 1206,174 1199,176 1197,185 1195,176 1188,174 1195,172"/>
-<circle cx="1197" cy="174" r="5.2" fill="#98bef3" opacity="1"/>
-<circle cx="1197" cy="174" r="2.96" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#99bdf3" points="1197,163 1199,172 1206,174 1199,176 1197,185 1195,176 1188,174 1195,172"/>
+<circle cx="1197" cy="174" r="5.16" fill="#99bdf3" opacity="1"/>
+<circle cx="1197" cy="174" r="2.94" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-22 · 0</title>
 <circle cx="1197" cy="209" r="2.55" fill="#8095bb" opacity="0.83"/>
@@ -1486,9 +1488,9 @@
 <circle cx="1197" cy="244" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-24 · 7</title>
-<polygon fill="#86d4e9" points="1197,267 1199,277 1207,279 1199,281 1197,291 1195,281 1187,279 1195,277"/>
-<circle cx="1197" cy="279" r="6.51" fill="#86d4e9" opacity="1"/>
-<circle cx="1197" cy="279" r="3.71" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#88d3ea" points="1197,267 1199,277 1207,279 1199,281 1197,291 1195,281 1187,279 1195,277"/>
+<circle cx="1197" cy="279" r="6.43" fill="#88d3ea" opacity="1"/>
+<circle cx="1197" cy="279" r="3.67" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-25 · 0</title>
 <circle cx="1222" cy="69" r="2.55" fill="#8095bb" opacity="0.83"/>
@@ -1500,9 +1502,9 @@
 <circle cx="1222" cy="139" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-10-28 · 8</title>
-<polygon fill="#84d8e7" points="1222,161 1224,172 1233,174 1224,176 1222,187 1220,176 1211,174 1220,172"/>
-<circle cx="1222" cy="174" r="6.7" fill="#84d8e7" opacity="1"/>
-<circle cx="1222" cy="174" r="3.82" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#85d6e8" points="1222,161 1224,172 1233,174 1224,176 1222,187 1220,176 1211,174 1220,172"/>
+<circle cx="1222" cy="174" r="6.62" fill="#85d6e8" opacity="1"/>
+<circle cx="1222" cy="174" r="3.77" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-10-29 · 0</title>
 <circle cx="1222" cy="209" r="2.55" fill="#8095bb" opacity="0.83"/>
@@ -1623,45 +1625,50 @@
 </g>
 <g><title>2026-12-07 · 1</title>
 <polygon fill="#9eb6f7" points="1374,93 1376,102 1383,104 1376,106 1374,115 1372,106 1365,104 1372,102"/>
-<circle cx="1374" cy="104" r="4.76" fill="#9eb6f7" opacity="1"/>
-<circle cx="1374" cy="104" r="2.71" fill="#f0f6ff" opacity="1"/>
+<circle cx="1374" cy="104" r="4.73" fill="#9eb6f7" opacity="1"/>
+<circle cx="1374" cy="104" r="2.7" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-12-08 · 5</title>
-<polygon fill="#8ccdec" points="1374,127 1376,137 1384,139 1376,141 1374,151 1372,141 1364,139 1372,137"/>
-<circle cx="1374" cy="139" r="6.07" fill="#8ccdec" opacity="1"/>
-<circle cx="1374" cy="139" r="3.46" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#8dccec" points="1374,127 1376,137 1384,139 1376,141 1374,151 1372,141 1364,139 1372,137"/>
+<circle cx="1374" cy="139" r="6.01" fill="#8dccec" opacity="1"/>
+<circle cx="1374" cy="139" r="3.43" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-12-09 · 6</title>
-<polygon fill="#89d0ea" points="1374,162 1376,172 1384,174 1376,176 1374,186 1372,176 1364,174 1372,172"/>
-<circle cx="1374" cy="174" r="6.3" fill="#89d0ea" opacity="1"/>
-<circle cx="1374" cy="174" r="3.59" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#8ad0eb" points="1374,162 1376,172 1384,174 1376,176 1374,186 1372,176 1364,174 1372,172"/>
+<circle cx="1374" cy="174" r="6.23" fill="#8ad0eb" opacity="1"/>
+<circle cx="1374" cy="174" r="3.55" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-12-10 · 0</title>
 <circle cx="1374" cy="209" r="2.55" fill="#8095bb" opacity="0.83"/>
 </g>
 <g><title>2026-12-11 · 8</title>
-<polygon fill="#84d8e7" points="1374,231 1376,242 1385,244 1376,246 1374,257 1372,246 1363,244 1372,242"/>
-<circle cx="1374" cy="244" r="6.7" fill="#84d8e7" opacity="1"/>
-<circle cx="1374" cy="244" r="3.82" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#85d6e8" points="1374,231 1376,242 1385,244 1376,246 1374,257 1372,246 1363,244 1372,242"/>
+<circle cx="1374" cy="244" r="6.62" fill="#85d6e8" opacity="1"/>
+<circle cx="1374" cy="244" r="3.77" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-12-12 · 6</title>
-<polygon fill="#89d0ea" points="1374,267 1376,277 1384,279 1376,281 1374,291 1372,281 1364,279 1372,277"/>
-<circle cx="1374" cy="279" r="6.3" fill="#89d0ea" opacity="1"/>
-<circle cx="1374" cy="279" r="3.59" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#8ad0eb" points="1374,267 1376,277 1384,279 1376,281 1374,291 1372,281 1364,279 1372,277"/>
+<circle cx="1374" cy="279" r="6.23" fill="#8ad0eb" opacity="1"/>
+<circle cx="1374" cy="279" r="3.55" fill="#f0f6ff" opacity="1"/>
 </g>
 <g><title>2026-12-13 · 5</title>
-<polygon fill="#8ccdec" points="1399,57 1401,67 1409,69 1401,71 1399,81 1397,71 1389,69 1397,67"/>
-<circle cx="1399" cy="69" r="6.07" fill="#8ccdec" opacity="1"/>
-<circle cx="1399" cy="69" r="3.46" fill="#f0f6ff" opacity="1"/>
+<polygon fill="#8dccec" points="1399,57 1401,67 1409,69 1401,71 1399,81 1397,71 1389,69 1397,67"/>
+<circle cx="1399" cy="69" r="6.01" fill="#8dccec" opacity="1"/>
+<circle cx="1399" cy="69" r="3.43" fill="#f0f6ff" opacity="1"/>
 </g>
-<g><title>2026-12-14 · 18</title>
+<g><title>2026-12-14 · 19</title>
 <polygon fill="#70f1db" points="1399,90 1401,102 1411,104 1401,106 1399,118 1397,106 1387,104 1397,102"/>
 <circle cx="1399" cy="104" r="8.2" fill="#70f1db" opacity="1"/>
 <circle cx="1399" cy="104" r="4.67" fill="#f0f6ff" opacity="1"/>
 </g>
-<g><title>2026-12-15 · 5</title>
-<polygon fill="#8ccdec" points="1399,127 1401,137 1409,139 1401,141 1399,151 1397,141 1389,139 1397,137"/>
-<circle cx="1399" cy="139" r="6.07" fill="#8ccdec" opacity="1"/>
-<circle cx="1399" cy="139" r="3.46" fill="#f0f6ff" opacity="1"/>
+<g><title>2026-12-15 · 7</title>
+<polygon fill="#88d3ea" points="1399,127 1401,137 1409,139 1401,141 1399,151 1397,141 1389,139 1397,137"/>
+<circle cx="1399" cy="139" r="6.43" fill="#88d3ea" opacity="1"/>
+<circle cx="1399" cy="139" r="3.67" fill="#f0f6ff" opacity="1"/>
+</g>
+<g><title>2026-12-16 · 2</title>
+<polygon fill="#99bdf3" points="1399,163 1401,172 1408,174 1401,176 1399,185 1397,176 1390,174 1397,172"/>
+<circle cx="1399" cy="174" r="5.16" fill="#99bdf3" opacity="1"/>
+<circle cx="1399" cy="174" r="2.94" fill="#f0f6ff" opacity="1"/>
 </g>
 </svg>
