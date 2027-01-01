@@ -16,7 +16,7 @@ I build Mac utilities in Swift. I like starting with something you can do with y
 
 <!-- constellation:start -->
 
-**137 contributions** on **26 active days** · [2025-12-28 – 2026-12-31](docs/daily.json)
+**150 contributions** on **27 active days** · [2025-12-28 – 2027-01-01](docs/daily.json)
 
 <!-- constellation:end -->
 
